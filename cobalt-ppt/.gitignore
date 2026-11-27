@@ -1,0 +1,7 @@
+﻿__pycache__/
+*.pyc
+.cobalt_cache/
+examples/.cobalt_cache/
+examples/preview/Slide*.PNG
+*.pptx
+!examples/demo.pptx
